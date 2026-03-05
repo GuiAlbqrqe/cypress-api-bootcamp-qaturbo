@@ -1,0 +1,1 @@
+// Arquivo de suporte carregado automaticamente antes dos testes.
